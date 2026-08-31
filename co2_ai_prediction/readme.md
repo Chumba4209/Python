@@ -43,6 +43,3 @@ For testing and evaluation, predictions can be compared with the recorded CO₂ 
 - Matplotlib
 - Random Forest Regression
 
-## Future Development
-
-The prediction pipeline is designed to be extended to receive live CO₂ measurements from IoT sensor nodes, allowing the trained model to provide real-time indoor CO₂ forecasts.
